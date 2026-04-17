@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report Generated="2026-04-17T22:41:58.9085650+02:00">
+  <JobType Type="IO">
+    <Completed>2419</Completed>
+    <Failed>457</Failed>
+    <AvgExecutionMs>1186.52</AvgExecutionMs>
+  </JobType>
+  <JobType Type="Prime">
+    <Completed>2840</Completed>
+    <Failed>0</Failed>
+    <AvgExecutionMs>73.77</AvgExecutionMs>
+  </JobType>
+</Report>

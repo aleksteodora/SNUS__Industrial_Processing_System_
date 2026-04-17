@@ -1,0 +1,15 @@
+C:\Users\Korisnik\Desktop\IndustrialProcessingSystem\IndustrialProcessingSystem\bin\Debug\net8.0\IndustrialProcessingSystem.exe
+C:\Users\Korisnik\Desktop\IndustrialProcessingSystem\IndustrialProcessingSystem\bin\Debug\net8.0\IndustrialProcessingSystem.deps.json
+C:\Users\Korisnik\Desktop\IndustrialProcessingSystem\IndustrialProcessingSystem\bin\Debug\net8.0\IndustrialProcessingSystem.runtimeconfig.json
+C:\Users\Korisnik\Desktop\IndustrialProcessingSystem\IndustrialProcessingSystem\bin\Debug\net8.0\IndustrialProcessingSystem.dll
+C:\Users\Korisnik\Desktop\IndustrialProcessingSystem\IndustrialProcessingSystem\bin\Debug\net8.0\IndustrialProcessingSystem.pdb
+C:\Users\Korisnik\Desktop\IndustrialProcessingSystem\IndustrialProcessingSystem\obj\Debug\net8.0\IndustrialProcessingSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Korisnik\Desktop\IndustrialProcessingSystem\IndustrialProcessingSystem\obj\Debug\net8.0\IndustrialProcessingSystem.AssemblyInfoInputs.cache
+C:\Users\Korisnik\Desktop\IndustrialProcessingSystem\IndustrialProcessingSystem\obj\Debug\net8.0\IndustrialProcessingSystem.AssemblyInfo.cs
+C:\Users\Korisnik\Desktop\IndustrialProcessingSystem\IndustrialProcessingSystem\obj\Debug\net8.0\IndustrialProcessingSystem.csproj.CoreCompileInputs.cache
+C:\Users\Korisnik\Desktop\IndustrialProcessingSystem\IndustrialProcessingSystem\obj\Debug\net8.0\IndustrialProcessingSystem.dll
+C:\Users\Korisnik\Desktop\IndustrialProcessingSystem\IndustrialProcessingSystem\obj\Debug\net8.0\refint\IndustrialProcessingSystem.dll
+C:\Users\Korisnik\Desktop\IndustrialProcessingSystem\IndustrialProcessingSystem\obj\Debug\net8.0\IndustrialProcessingSystem.pdb
+C:\Users\Korisnik\Desktop\IndustrialProcessingSystem\IndustrialProcessingSystem\obj\Debug\net8.0\IndustrialProcessingSystem.genruntimeconfig.cache
+C:\Users\Korisnik\Desktop\IndustrialProcessingSystem\IndustrialProcessingSystem\obj\Debug\net8.0\ref\IndustrialProcessingSystem.dll
+C:\Users\Korisnik\Desktop\IndustrialProcessingSystem\IndustrialProcessingSystem\bin\Debug\net8.0\SystemConfig.xml
